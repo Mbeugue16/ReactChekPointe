@@ -1,0 +1,6 @@
+{
+  "name": "Nom du produit",
+  "price": 29.99,
+  "description": "Description détaillée du produit.",
+  "image": "https://exemple.com/image-du-produit.jpg"
+}
